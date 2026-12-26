@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://the-tivano.onrender.com/sitemap.xml
